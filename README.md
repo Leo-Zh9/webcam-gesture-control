@@ -1,4 +1,4 @@
-﻿# Computer Vision–Based Virtual Input System
+﻿# Webcam Gesture Control
 
 ## Overview
 
@@ -28,6 +28,8 @@ A real-time hand-tracking system that converts webcam input into mouse control. 
 ## Installation
 
 ```bash
+git clone https://github.com/Leo-Zh9/webcam-gesture-control.git
+cd webcam-gesture-control
 pip install mediapipe opencv-python pyautogui numpy
 ```
 
